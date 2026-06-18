@@ -56,7 +56,7 @@ export default function Certifications() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(135deg,var(--navy-800),var(--navy-900))', padding:'88px var(--gutter) 72px', textAlign:'center', color:'#fff' }}>
+      <div style={{ background:'linear-gradient(135deg,var(--navy-800),var(--navy-900))', padding:'88px 0 72px', textAlign:'center', color:'#fff' }}>
         <SectionLabel color="rgba(255,255,255,.5)">Security & Quality</SectionLabel>
         <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,4.5vw,3rem)', fontWeight:800, color:'#fff', letterSpacing:'-0.025em', marginBottom:16, lineHeight:1.1 }}>
           Certified for Enterprise Security
@@ -79,7 +79,7 @@ export default function Certifications() {
       </div>
 
       {/* Cert cards */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <div style={{ display:'grid', gridTemplateColumns:'repeat(2,1fr)', gap:24 }} className="cert-grid">
             {CERTS.map(cert => (
@@ -123,7 +123,7 @@ export default function Certifications() {
       </section>
 
       {/* Trust section */}
-      <section style={{ background:'#fff', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'72px 0' }}>
         <div className="container" style={{ textAlign:'center' }}>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', marginBottom:14 }}>Your data is safe with SDS Manager</h2>
           <p style={{ fontSize:16.5, color:'var(--text-muted)', maxWidth:560, margin:'0 auto 40px', lineHeight:1.65 }}>

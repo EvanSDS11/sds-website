@@ -46,7 +46,8 @@ function CalendarStep({ onSelect }) {
         })}
       </div>
       <div style={{marginTop:20,display:'flex',alignItems:'center',gap:8,fontSize:13,color:'var(--text-muted)'}}>
-        <span>🌍</span><span style={{fontWeight:600}}>Time zone</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <span style={{fontWeight:600}}>Time zone</span>
         <span style={{color:'var(--blue-600)'}}>Asia/Dhaka (UTC+6) ▾</span>
       </div>
     </div>
@@ -71,7 +72,7 @@ function DetailsStep({ date, onBack }) {
     <div style={{overflowY:'auto',maxHeight:'68vh',paddingRight:4}}>
       <button onClick={onBack} style={{background:'var(--gray-100)',border:'none',borderRadius:999,width:36,height:36,cursor:'pointer',fontSize:18,color:'var(--blue-600)',display:'flex',alignItems:'center',justifyContent:'center',marginBottom:16}}>←</button>
       <h3 style={{fontFamily:'var(--font-display)',fontSize:20,fontWeight:700,color:'var(--navy-800)',marginBottom:6}}>Enter Details</h3>
-      {date&&<p style={{fontSize:13,color:'var(--text-muted)',marginBottom:20}}>📅 {MONTHS[date.month]} {date.day}, {date.year} · ⏱ 30 min · Asia/Dhaka</p>}
+      {date&&<p style={{fontSize:13,color:'var(--text-muted)',marginBottom:20}}>{MONTHS[date.month]} {date.day}, {date.year} · 30 min · Asia/Dhaka</p>}
       <div style={{display:'flex',flexDirection:'column',gap:14}}>
         {[['Name *','name','text','Your full name'],['Email *','email','email','you@company.com']].map(([label,key,type,ph])=>(
           <div key={key}>
@@ -130,14 +131,14 @@ function DemoModal({ onClose }) {
           </div>
           <div>
             <h2 style={{fontFamily:'var(--font-display)',fontSize:19,fontWeight:800,color:'var(--navy-800)',marginBottom:10}}>SDS Manager Demo</h2>
-            <p style={{fontSize:13.5,color:'var(--text-muted)',display:'flex',alignItems:'center',gap:6,marginBottom:6}}>⏱ 30 min</p>
-            {date&&step==='details'&&<p style={{fontSize:13,color:'var(--text-muted)',marginBottom:4}}>📅 {MONTHS[date.month]} {date.day}, {date.year}</p>}
-            {date&&step==='details'&&<p style={{fontSize:13,color:'var(--text-muted)'}}>🌍 Asia/Dhaka</p>}
+            <p style={{fontSize:13.5,color:'var(--text-muted)',display:'flex',alignItems:'center',gap:6,marginBottom:6}}>30 min</p>
+            {date&&step==='details'&&<p style={{fontSize:13,color:'var(--text-muted)',marginBottom:4}}>{MONTHS[date.month]} {date.day}, {date.year}</p>}
+            {date&&step==='details'&&<p style={{fontSize:13,color:'var(--text-muted)'}}>Asia/Dhaka</p>}
             <p style={{fontSize:13,color:'var(--text-muted)',lineHeight:1.65,marginTop:12}}>Let's have a quick video call to discuss how SDS Manager can help you manage your Safety Data Sheets.</p>
           </div>
           <div style={{borderTop:'1px solid var(--border-subtle)',paddingTop:14,display:'flex',gap:16,fontSize:12}}>
-            <a href="#" style={{color:'var(--blue-600)'}}>Cookie settings</a>
-            <a href="#" style={{color:'var(--blue-600)'}}>Privacy Policy</a>
+            <a href="https://sdsmanager.com/us/privacy-policy/" target="_blank" rel="noreferrer" style={{color:'var(--blue-600)'}}>Privacy Policy</a>
+            <a href="https://sdsmanager.com/us/terms-and-conditions/" target="_blank" rel="noreferrer" style={{color:'var(--blue-600)'}}>Terms</a>
           </div>
         </div>
         {/* Right */}
@@ -178,10 +179,10 @@ function ProductApp() {
       <div style={{flex:1,display:'flex',flexDirection:'column',overflow:'hidden'}}>
         <div style={{display:'flex',alignItems:'center',gap:8,padding:'8px 12px',background:'#fff',borderBottom:'1px solid var(--border-subtle)'}}>
           <div style={{flex:1,maxWidth:230,display:'flex',alignItems:'center',gap:6,background:'var(--gray-100)',borderRadius:6,padding:'5px 9px'}}>
-            <span style={{fontSize:9,color:'var(--text-faint)'}}>🔍</span>
+            <svg width="9" height="9" viewBox="0 0 24 24" fill="none" stroke="var(--text-faint)" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             <span style={{fontSize:9.5,color:'var(--text-faint)'}}>Search 18M+ Safety Data Sheets...</span>
           </div>
-          <span style={{marginLeft:'auto',fontSize:9,fontWeight:600,color:'var(--text-muted)',border:'1px solid var(--border-subtle)',borderRadius:999,padding:'2px 7px'}}>🇺🇸 US</span>
+          <span style={{marginLeft:'auto',fontSize:9,fontWeight:600,color:'var(--text-muted)',border:'1px solid var(--border-subtle)',borderRadius:999,padding:'2px 7px'}}>US</span>
         </div>
         <div style={{padding:11,overflow:'hidden'}}>
           <div style={{display:'flex',alignItems:'center',justifyContent:'space-between',marginBottom:9}}>
@@ -219,7 +220,7 @@ function ProductApp() {
                 </div>)}
               </div>
               <div style={{background:'linear-gradient(135deg,var(--blue-600),var(--navy-800))',borderRadius:8,padding:'8px 9px',color:'#fff'}}>
-                <div style={{fontSize:9.5,fontWeight:700,marginBottom:2}}>✨ AI Assistant</div>
+                <div style={{fontSize:9.5,fontWeight:700,marginBottom:2}}>AI Assistant</div>
                 <div style={{fontSize:8.5,color:'rgba(255,255,255,.8)',lineHeight:1.4}}>"What PPE for Acetone?"</div>
               </div>
             </div>
@@ -252,7 +253,7 @@ function LaptopVisual() {
 function VideoSection() {
   const [playing, setPlaying] = useState(false)
   return (
-    <section style={{background:'#fff',padding:'80px var(--gutter)'}}>
+    <section style={{background:'#fff',padding:'80px 0'}}>
       <div className="container">
         <div style={{textAlign:'center',marginBottom:44}}>
           <p className="ds-overline" style={{marginBottom:12}}>MSDS System</p>
@@ -303,7 +304,7 @@ const WEBINARS = [
 ]
 function WebinarsSection() {
   return (
-    <section style={{background:'linear-gradient(135deg,#e8eaff,#dde0ff)',padding:'72px var(--gutter)'}}>
+    <section style={{background:'linear-gradient(135deg,#e8eaff,#dde0ff)',padding:'72px 0'}}>
       <div className="container">
         <h2 style={{textAlign:'center',fontFamily:'var(--font-display)',fontSize:'clamp(1.75rem,3.5vw,2.25rem)',fontWeight:800,color:'var(--navy-800)',letterSpacing:'-0.02em',marginBottom:40}}>Upcoming Webinars</h2>
         <div style={{display:'grid',gridTemplateColumns:'repeat(auto-fit,minmax(260px,1fr))',gap:20,maxWidth:900,margin:'0 auto'}}>
@@ -311,7 +312,10 @@ function WebinarsSection() {
             <div key={i} style={{background:'#fff',borderRadius:'var(--radius-xl)',padding:26,boxShadow:'var(--shadow-md)',display:'flex',flexDirection:'column',gap:12}}>
               <span style={{display:'inline-flex',alignSelf:'flex-start',background:'var(--blue-600)',color:'#fff',fontSize:11,fontWeight:700,borderRadius:'var(--radius-pill)',padding:'3px 11px',letterSpacing:'.04em'}}>{w.tag}</span>
               <h3 style={{fontFamily:'var(--font-display)',fontSize:15.5,fontWeight:700,color:'var(--navy-800)',lineHeight:1.4}}>{w.title}</h3>
-              <div style={{fontSize:13,color:'var(--text-muted)'}}>📅 {w.date} · {w.time}</div>
+              <div style={{fontSize:13,color:'var(--text-muted)',display:'flex',alignItems:'center',gap:6}}>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                  {w.date} · {w.time}
+                </div>
               <a href={w.link} target="_blank" rel="noreferrer" style={{display:'inline-flex',alignItems:'center',gap:6,color:'var(--blue-600)',fontSize:14,fontWeight:600,textDecoration:'none',marginTop:'auto'}}>
                 Register Now <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
               </a>
@@ -346,7 +350,7 @@ const HOW_ITEMS = [
 
 function HowItWorksSection() {
   return (
-    <section style={{background:'#fff',padding:'80px var(--gutter)'}}>
+    <section style={{background:'#fff',padding:'80px 0'}}>
       <div className="container">
         <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:64,alignItems:'flex-start'}} className="how-grid">
           {/* Left: barcode scan visual (Image 1 shows barcode scanner beside the accordion) */}
@@ -386,14 +390,20 @@ function MigrationSection() {
     "You'll receive an email confirmation with login details to access your SDS Manager account",
     'If you\'re satisfied, start your subscription. If not, we\'ll part ways as friends -- no hard feelings!',
   ]
+  const benefitIcons = [
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>,
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>,
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>,
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>,
+  ]
   const benefits = [
-    {icon:'💰',text:'Minimum 50% savings guaranteed'},
-    {icon:'🔄',text:'Free migration of your SDS from your current vendor including location structure'},
-    {icon:'🎓',text:'Free Training'},
-    {icon:'👥',text:'Join hundreds of customers who have already made the switch!'},
+    {text:'Minimum 50% savings guaranteed'},
+    {text:'Free migration of your SDS from your current vendor including location structure'},
+    {text:'Free Training'},
+    {text:'Join hundreds of customers who have already made the switch'},
   ]
   return (
-    <section style={{background:'#fff',padding:'80px var(--gutter)'}}>
+    <section style={{background:'#fff',padding:'80px 0'}}>
       <div className="container">
         <div style={{textAlign:'center',marginBottom:52}}>
           <h2 style={{fontFamily:'var(--font-display)',fontSize:'clamp(1.75rem,3.5vw,2.25rem)',fontWeight:800,color:'var(--navy-800)',letterSpacing:'-0.02em',marginBottom:10}}>
@@ -407,7 +417,7 @@ function MigrationSection() {
             <div style={{background:'var(--yellow-400)',borderRadius:'var(--radius-2xl)',padding:'28px 20px 28px 20px',display:'flex',flexDirection:'column',gap:14}}>
               {benefits.map((b,i)=>(
                 <div key={i} style={{background:'#fff',borderRadius:'var(--radius-lg)',padding:'14px 18px',display:'flex',alignItems:'center',gap:14,boxShadow:'var(--shadow-sm)',marginLeft:i%2===0?0:28,transition:'transform var(--dur-base)'}}>
-                  <div style={{width:40,height:40,borderRadius:10,background: i===0?'var(--blue-100)':i===1?'#fce4e4':i===2?'var(--yellow-100)':'var(--blue-50)',display:'grid',placeItems:'center',fontSize:20,flexShrink:0}}>{b.icon}</div>
+                  <div style={{width:40,height:40,borderRadius:10,background: i===0?'var(--blue-100)':i===1?'#fce4e4':i===2?'var(--yellow-100)':'var(--blue-50)',display:'grid',placeItems:'center',flexShrink:0}}>{benefitIcons[i]}</div>
                   <span style={{fontSize:14,fontWeight:600,color:'var(--navy-800)',lineHeight:1.4}}>{b.text}</span>
                 </div>
               ))}
@@ -441,7 +451,7 @@ function MigrationSection() {
 ══════════════════════════════════════════════════════════ */
 function GetStartedSection({ onDemo }) {
   return (
-    <section style={{background:'var(--gray-50)',padding:'72px var(--gutter)'}}>
+    <section style={{background:'var(--gray-50)',padding:'72px 0'}}>
       <div className="container">
         <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:64,alignItems:'center'}} className="getstarted-grid">
           <div>
@@ -549,7 +559,7 @@ function SoftwareSolutions() {
     {type:'exactsds',title:'ExactSDS -- SDS Authoring, Creation & Translation',desc:'ExactSDS automates compliant SDS authoring across 50+ countries. Quickly generate GHS-aligned Safety Data Sheets with built-in translation and up-to-date regulatory support.',link:'/us/sds-authoring/'},
   ]
   return (
-    <section style={{background:'var(--gray-50)',padding:'80px var(--gutter)'}}>
+    <section style={{background:'var(--gray-50)',padding:'80px 0'}}>
       <div className="container">
         <h2 style={{textAlign:'center',fontFamily:'var(--font-display)',fontSize:'clamp(1.75rem,3.5vw,2.25rem)',fontWeight:800,color:'var(--navy-800)',letterSpacing:'-0.02em',marginBottom:52}}>SDS Software Solutions</h2>
         <div style={{display:'grid',gridTemplateColumns:'1fr 1fr',gap:40}} className="solutions-grid">
@@ -574,13 +584,21 @@ function SoftwareSolutions() {
 /* ══════════════════════════════════════════════════════════
    FEATURES GRID
 ══════════════════════════════════════════════════════════ */
+const FEAT_ICONS = {
+  library: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>,
+  update: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--teal-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>,
+  qr: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--yellow-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>,
+  globe: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>,
+  check: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--teal-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>,
+  ai: <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--navy-800)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>,
+}
 const FEATURES=[
-  {icon:'📚',iconBg:'#dbeafe',img:'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=340&fit=crop',title:'Centralized SDS Library',desc:'Every Safety Data Sheet in one searchable place -- organized by location and always current.',to:'/us/search/'},
-  {icon:'🔄',iconBg:'#d1fae5',img:'https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&h=340&fit=crop',title:'Always Up to Date',desc:'We automatically keep your safety data sheets current so you\'re always inspection-ready.',to:'/us/'},
-  {icon:'📱',iconBg:'#fef3c7',img:'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=340&fit=crop',title:'Instant QR Access',desc:'Employees reach the right SDS through intranet links, QR posters, or the mobile app.',to:'/us/risk-assessment/'},
-  {icon:'🌍',iconBg:'#dbeafe',img:'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=340&fit=crop',title:'40 Languages',desc:'Give every worker SDS access in their own language across 50+ countries worldwide.',to:'/us/features/'},
-  {icon:'✅',iconBg:'#d1fae5',img:'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=340&fit=crop',title:'OSHA HazCom Compliant',desc:'Stay aligned with HazCom 2025, GHS Rev 7 and REACH with built-in validation tools.',to:'/us/certifications/'},
-  {icon:'🤖',iconBg:'#fef9c3',img:'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&h=340&fit=crop',title:'SDS AI Assistant',desc:'Ask questions about any chemical and get instant, sourced answers from your library.',to:'/us/features/'},
+  {icon:FEAT_ICONS.library,iconBg:'#dbeafe',img:'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=340&fit=crop',title:'Centralized SDS Library',desc:'Every Safety Data Sheet in one searchable place — organized by location and always current.',to:'/us/search/'},
+  {icon:FEAT_ICONS.update,iconBg:'#d1fae5',img:'https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=600&h=340&fit=crop',title:'Always Up to Date',desc:'We automatically keep your safety data sheets current so you\'re always inspection-ready.',to:'/us/'},
+  {icon:FEAT_ICONS.qr,iconBg:'#fef3c7',img:'https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=340&fit=crop',title:'Instant QR Access',desc:'Employees reach the right SDS through intranet links, QR posters, or the mobile app.',to:'/us/risk-assessment/'},
+  {icon:FEAT_ICONS.globe,iconBg:'#dbeafe',img:'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=340&fit=crop',title:'40 Languages',desc:'Give every worker SDS access in their own language across 50+ countries worldwide.',to:'/us/features/'},
+  {icon:FEAT_ICONS.check,iconBg:'#d1fae5',img:'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=340&fit=crop',title:'OSHA HazCom Compliant',desc:'Stay aligned with HazCom 2025, GHS Rev 7 and REACH with built-in validation tools.',to:'/us/certifications/'},
+  {icon:FEAT_ICONS.ai,iconBg:'#fef9c3',img:'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=600&h=340&fit=crop',title:'SDS AI Assistant',desc:'Ask questions about any chemical and get instant, sourced answers from your library.',to:'/us/features/'},
 ]
 const TONES={blue:'var(--blue-100)',teal:'var(--teal-100)',yellow:'var(--yellow-100)'}
 function FeatCard({img,tone,title,desc,to}) {
@@ -668,14 +686,14 @@ export default function Home() {
             <div style={{background:'linear-gradient(160deg,#f0f4ff 0%,#e8edff 100%)',borderRadius:24,padding:'36px 32px',border:'1px solid rgba(99,102,241,.15)',boxShadow:'0 20px 60px rgba(79,70,229,.12)'}}>
               <div style={{display:'flex',flexDirection:'column',gap:20}}>
                 {[
-                  {icon:'📋',title:'17M+ Safety Data Sheets',desc:'Search the world\'s largest SDS database — always current, always compliant.'},
-                  {icon:'🔄',title:'Automatic SDS Updates',desc:'We monitor supplier websites and alert you when new revisions are available.'},
-                  {icon:'📱',title:'Instant QR Code Access',desc:'Employees scan a QR poster to access all SDSs — no login required.'},
-                  {icon:'🌍',title:'39+ Languages',desc:'Full SDS management in every language your workforce needs.'},
-                  {icon:'✅',title:'OSHA HazCom 2025 Ready',desc:'GHS Rev 7, REACH, and 50+ country regulations built in.'},
+                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>,title:'17M+ Safety Data Sheets',desc:'Search the world\'s largest SDS database — always current, always compliant.'},
+                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>,title:'Automatic SDS Updates',desc:'We monitor supplier websites and alert you when new revisions are available.'},
+                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>,title:'Instant QR Code Access',desc:'Employees scan a QR poster to access all SDSs — no login required.'},
+                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>,title:'39+ Languages',desc:'Full SDS management in every language your workforce needs.'},
+                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>,title:'OSHA HazCom 2025 Ready',desc:'GHS Rev 7, REACH, and 50+ country regulations built in.'},
                 ].map(item => (
                   <div key={item.title} style={{display:'flex',gap:14,alignItems:'flex-start',padding:'14px 16px',background:'rgba(255,255,255,.75)',borderRadius:14,backdropFilter:'blur(8px)'}}>
-                    <div style={{width:40,height:40,borderRadius:10,background:'#fff',display:'grid',placeItems:'center',fontSize:20,flexShrink:0,boxShadow:'0 2px 8px rgba(79,70,229,.12)'}}>
+                    <div style={{width:40,height:40,borderRadius:10,background:'#fff',display:'grid',placeItems:'center',flexShrink:0,boxShadow:'0 2px 8px rgba(79,70,229,.12)'}}>
                       {item.icon}
                     </div>
                     <div>
@@ -704,7 +722,7 @@ export default function Home() {
       </div>
 
       {/* Customer logos carousel */}
-      <section style={{padding:'56px var(--gutter)',background:'#fff'}}>
+      <section style={{padding:'56px 0',background:'#fff'}}>
         <div className="container">
           <CustomerLogoCarousel label="Trusted by 10,000+ safety managers worldwide" />
         </div>
@@ -768,24 +786,6 @@ export default function Home() {
           </div>
           <div style={{textAlign:'center',marginTop:32}}>
             <Link to="/us/customer-stories/" className="btn btn-secondary">Read all customer stories →</Link>
-          </div>
-        </div>
-      </section>
-
-      {/* Pricing */}
-      <section className="section">
-        <div className="container">
-          <div style={{textAlign:'center',maxWidth:660,margin:'0 auto 48px'}}>
-            <p className="ds-overline" style={{marginBottom:12}}>Pricing</p>
-            <h2 style={{fontFamily:'var(--font-display)',fontSize:'2.5rem',fontWeight:800,color:'var(--navy-800)',letterSpacing:'-0.02em'}}>Sensational features, sensible prices</h2>
-            <p style={{fontSize:'var(--fs-body-lg)',color:'var(--text-muted)',marginTop:12}}>Pay only for the SDSs in your library. No per-user fees, no contracts.</p>
-          </div>
-          <div style={{display:'grid',gridTemplateColumns:'repeat(4,1fr)',gap:20}} className="pricing-grid-home">
-            {PRICING.map(p=><PricingCard key={p.name} {...p} />)}
-          </div>
-          <style>{`@media(max-width:900px){.pricing-grid-home{grid-template-columns:repeat(2,1fr)}}@media(max-width:540px){.pricing-grid-home{grid-template-columns:1fr}}`}</style>
-          <div style={{textAlign:'center',marginTop:24}}>
-            <Link to="/us/pricing/" className="btn btn-ghost">See full pricing details →</Link>
           </div>
         </div>
       </section>

@@ -75,7 +75,7 @@ export default function DirectSDS() {
       </Helmet>
 
       {/* ── Hero (matches Image 3) ─────────────────────────────────── */}
-      <div style={{ background:'linear-gradient(180deg,var(--gray-50) 0%,#fff 100%)', padding:'80px var(--gutter) 64px' }}>
+      <div style={{ background:'linear-gradient(180deg,var(--gray-50) 0%,#fff 100%)', padding:'80px 0 64px' }}>
         <div style={{ maxWidth:680, margin:'0 auto', textAlign:'center' }}>
           <div className="ds-overline" style={{ marginBottom:16, display:'block' }}>OSHA HazCom Compliant</div>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,4.5vw,3rem)', fontWeight:800, color:'var(--navy-800)', lineHeight:1.1, letterSpacing:'-0.025em', marginBottom:20 }}>
@@ -92,7 +92,7 @@ export default function DirectSDS() {
       </div>
 
       {/* ── Flow diagram ─────────────────────────────────────────────── */}
-      <div style={{ background:'#fff', padding:'48px var(--gutter) 0' }}>
+      <div style={{ background:'#fff', padding:'48px 0 0' }}>
         <div className="container" style={{ maxWidth:900 }}>
           <div style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:0, flexWrap:'wrap' }}>
             {[['🛒','Customer places order'],['→',null],['⚡','DirectSDS triggered'],['→',null],['📧','SDS emailed instantly'],['→',null],['🔄','Auto-updates forever']].map((step,i)=>(
@@ -112,7 +112,7 @@ export default function DirectSDS() {
       </div>
 
       {/* ── What DirectSDS does (Image 3) ─────────────────────────── */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>What DirectSDS Does</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.875rem,3.5vw,2.5rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:12, letterSpacing:'-0.02em' }}>What DirectSDS does</h2>
@@ -125,7 +125,7 @@ export default function DirectSDS() {
       </section>
 
       {/* ── How it works ─────────────────────────────────────────────── */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>How It Works</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>Easy to launch today, effortless to maintain tomorrow.</h2>
@@ -137,7 +137,7 @@ export default function DirectSDS() {
       </section>
 
       {/* ── Feature row ─────────────────────────────────────────────── */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:56, alignItems:'center' }} className="feat-row">
             <div>
@@ -172,7 +172,7 @@ export default function DirectSDS() {
       </section>
 
       {/* ── Key benefits ─────────────────────────────────────────────── */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Key Benefits</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>Turn SDS distribution into a background process</h2>
@@ -192,7 +192,7 @@ export default function DirectSDS() {
       </section>
 
       {/* Customer logos */}
-      <section style={{ background:'var(--gray-50)', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'56px 0' }}>
         <div className="container"><CustomerLogoCarousel label="Trusted by chemical distributors and eCommerce companies worldwide" /></div>
       </section>
 

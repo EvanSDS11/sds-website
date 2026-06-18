@@ -13,25 +13,39 @@ const linkS = (on) => ({
   whiteSpace:'nowrap', transition:'all var(--dur-fast)',
 })
 
+const NAV_ICONS = {
+  shield:   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>,
+  alert:    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>,
+  clipboard:<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1" ry="1"/><path d="M9 12l2 2 4-4"/></svg>,
+  risk:     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>,
+  file:     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>,
+  inventory:<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>,
+  send:     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>,
+  edit:     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>,
+  search:   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>,
+  gift:     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><path d="M12 22V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>,
+  tag:      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>,
+  truck:    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>,
+}
 const SOLUTIONS = {
   EHS:[
-    {icon:'🛡️',title:'EHS Overview',desc:'Connected EHS platform.',to:'/us/ehs-software/'},
-    {icon:'⚠️',title:'Incident Management',desc:'Report and resolve every incident.',to:'/us/ehs-software/incident-management-software/'},
-    {icon:'📋',title:'Audit & Inspection',desc:'Mobile checklists, auto CAPA.',to:'/us/ehs-software/audit-inspection-software/'},
-    {icon:'🚨',title:'Risk Management',desc:'Identify and control hazards.',to:'/us/ehs-software/risk-management-software/'},
+    {icon:NAV_ICONS.shield,   title:'EHS Overview',         desc:'Connected EHS platform.',            to:'/us/ehs-software/'},
+    {icon:NAV_ICONS.alert,    title:'Incident Management',  desc:'Report and resolve every incident.', to:'/us/ehs-software/incident-management-software/'},
+    {icon:NAV_ICONS.clipboard,title:'Audit & Inspection',   desc:'Mobile checklists, auto CAPA.',      to:'/us/ehs-software/audit-inspection-software/'},
+    {icon:NAV_ICONS.risk,     title:'Risk Management',      desc:'Identify and control hazards.',       to:'/us/ehs-software/risk-management-software/'},
   ],
   'Chemical Management':[
-    {icon:'📚',title:'SDS Management',desc:'Centralised always-current library.',to:'/us/'},
-    {icon:'🧪',title:'Chemical Inventory',desc:'Track every container, every site.',to:'/us/chemical-inventory-management/'},
-    {icon:'📤',title:'DirectSDS Distribution',desc:'Automated SDS delivery.',to:'/us/sds-distribution/'},
-    {icon:'✨',title:'ExactSDS Authoring',desc:'AI-powered SDS creation.',to:'/us/sds-authoring/'},
+    {icon:NAV_ICONS.file,     title:'SDS Management',       desc:'Centralised always-current library.', to:'/us/'},
+    {icon:NAV_ICONS.inventory,title:'Chemical Inventory',   desc:'Track every container, every site.',  to:'/us/chemical-inventory-management/'},
+    {icon:NAV_ICONS.send,     title:'DirectSDS Distribution',desc:'Automated SDS delivery.',            to:'/us/sds-distribution/'},
+    {icon:NAV_ICONS.edit,     title:'ExactSDS Authoring',   desc:'AI-powered SDS creation.',            to:'/us/sds-authoring/'},
   ],
 }
 const FREE_TOOLS=[
-  {icon:'🔍',title:'SDS Search',desc:'17M+ Safety Data Sheets',to:'/us/search/'},
-  {icon:'🆓',title:'Free SDS Management',desc:'Up to 200 SDS, free forever',to:'/us/free-sds-management-software/'},
-  {icon:'🏷️',title:'Secondary Container Labels',desc:'GHS label generator',to:'/us/create-secondary-container-label/'},
-  {icon:'🚚',title:'Transport Label Generator',desc:'GHS-compliant shipping labels',to:'/us/transport-label-generator/'},
+  {icon:NAV_ICONS.search,title:'SDS Search',                desc:'17M+ Safety Data Sheets',            to:'/us/search/'},
+  {icon:NAV_ICONS.gift,  title:'Free SDS Management',       desc:'Up to 200 SDS, free forever',        to:'/us/free-sds-management-software/'},
+  {icon:NAV_ICONS.tag,   title:'Secondary Container Labels',desc:'GHS label generator',                to:'/us/create-secondary-container-label/'},
+  {icon:NAV_ICONS.truck, title:'Transport Label Generator', desc:'GHS-compliant shipping labels',      to:'/us/transport-label-generator/'},
 ]
 const ABOUT_LINKS=[
   {title:'About Us',to:'/us/about-us/'},
@@ -97,7 +111,7 @@ function MegaPanel({ close }) {
             <div style={{ display:'flex', gap:10 }}
               onMouseEnter={e=>e.currentTarget.parentElement.style.background='var(--gray-50)'}
               onMouseLeave={e=>e.currentTarget.parentElement.style.background='transparent'}>
-              <div style={{ width:34,height:34,borderRadius:9,background:'var(--blue-50)',display:'grid',placeItems:'center',flexShrink:0,fontSize:16 }}>{s.icon}</div>
+              <div style={{ width:34,height:34,borderRadius:9,background:'var(--blue-50)',display:'grid',placeItems:'center',flexShrink:0 }}>{s.icon}</div>
               <div>
                 <div style={{ fontWeight:700,color:'var(--navy-800)',fontSize:13.5 }}>{s.title}</div>
                 <div style={{ fontSize:12,color:'var(--text-muted)',lineHeight:1.4,marginTop:2 }}>{s.desc}</div>
@@ -118,7 +132,7 @@ function SimpleMenu({ items, close }) {
           style={{ display:'flex', alignItems:it.icon?'flex-start':'center', gap:9, padding:'9px 11px', borderRadius:9, textDecoration:'none' }}
           onMouseEnter={e=>e.currentTarget.style.background='var(--gray-50)'}
           onMouseLeave={e=>e.currentTarget.style.background='transparent'}>
-          {it.icon && <div style={{ width:30,height:30,borderRadius:8,background:'var(--blue-50)',display:'grid',placeItems:'center',flexShrink:0,fontSize:14 }}>{it.icon}</div>}
+          {it.icon && <div style={{ width:30,height:30,borderRadius:8,background:'var(--blue-50)',display:'grid',placeItems:'center',flexShrink:0 }}>{it.icon}</div>}
           <div>
             <div style={{ fontWeight:600,color:'var(--navy-800)',fontSize:13.5 }}>{it.title}</div>
             {it.desc && <div style={{ fontSize:12,color:'var(--text-muted)',marginTop:1 }}>{it.desc}</div>}
@@ -169,7 +183,7 @@ export default function Navbar() {
     <>
       <style>{`@keyframes menuIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:translateY(0)}}`}</style>
       <header ref={navRef} style={{ position:'sticky',top:0,zIndex:'var(--z-sticky)',background:'rgba(255,255,255,.93)',backdropFilter:'blur(16px)',WebkitBackdropFilter:'blur(16px)',borderBottom:'1px solid var(--border-subtle)',boxShadow:scrolled?'var(--shadow-sm)':'none',transition:'box-shadow var(--dur-base)' }}>
-        <div style={{ maxWidth:'var(--container-max)',margin:'0 auto',padding:'0 var(--gutter)',display:'flex',alignItems:'center',height:'var(--nav-h)',gap:4 }} onMouseLeave={()=>setOpen(null)}>
+        <div style={{ width:'100%',maxWidth:'var(--container-max)',margin:'0 auto',padding:'0 var(--gutter)',display:'flex',alignItems:'center',height:'var(--nav-h)',gap:4 }} onMouseLeave={()=>setOpen(null)}>
           <Link to="/us/" style={{ textDecoration:'none',display:'flex',alignItems:'center',marginRight:10,flexShrink:0 }}>
             <Logo height={36} />
           </Link>

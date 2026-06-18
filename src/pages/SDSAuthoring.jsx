@@ -109,7 +109,7 @@ export default function SDSAuthoring() {
       </Helmet>
 
       {/* ── Hero (matches Image 1 exactly) ─────────────────────────── */}
-      <div style={{ background:'linear-gradient(180deg,var(--gray-50) 0%,#fff 100%)', padding:'80px var(--gutter) 64px' }}>
+      <div style={{ background:'linear-gradient(180deg,var(--gray-50) 0%,#fff 100%)', padding:'80px 0 64px' }}>
         <div style={{ maxWidth:720, margin:'0 auto', textAlign:'center' }}>
           <div className="ds-overline" style={{ marginBottom:16, display:'block' }}>SDS Authoring Software</div>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,4.5vw,3rem)', fontWeight:800, color:'var(--navy-800)', lineHeight:1.1, letterSpacing:'-0.025em', marginBottom:20 }}>
@@ -129,7 +129,7 @@ export default function SDSAuthoring() {
       <StatStrip stats={[['10×','Faster SDS Creation'],['80%','Less Authoring Time'],['122M+','Substance Database'],['39+','Languages'],['50+','Countries/Regulations']]} />
 
       {/* ── Core features grid ─────────────────────────────────────── */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>ExactSDS</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.875rem,3.5vw,2.5rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:10, letterSpacing:'-0.02em' }}>All-in-One SDS Authoring Solution</h2>
@@ -142,7 +142,7 @@ export default function SDSAuthoring() {
       </section>
 
       {/* ── Feature rows with real images ─────────────────────────── */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           {[
             { eyebrow:'AI Technology', title:'From CAS number to compliant SDS in minutes', desc:'Our AI is trained on 17M+ real-world SDS records from 800+ companies. It automatically classifies hazards according to GHS Rev 7, OSHA HazCom 2025, EU CLP, and 50+ other regulations — eliminating hours of manual research.', bullets:['Auto-populate all 16 SDS sections','GHS hazard classification from CAS','Regulation-specific H/P statements','Cross-check against 122M+ substances'], img:'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=680&h=460&fit=crop' },
@@ -171,7 +171,7 @@ export default function SDSAuthoring() {
       </section>
 
       {/* ── Why Choose cards ───────────────────────────────────────── */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Why Choose ExactSDS</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.875rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48, letterSpacing:'-0.02em' }}>Built for global compliance at scale</h2>
@@ -183,7 +183,7 @@ export default function SDSAuthoring() {
       </section>
 
       {/* ── Pricing ─────────────────────────────────────────────────── */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Pricing</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>SDS Authoring Pricing Plans</h2>
@@ -225,7 +225,7 @@ export default function SDSAuthoring() {
       </section>
 
       {/* Logos */}
-      <section style={{ background:'var(--gray-50)', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'56px 0' }}>
         <div className="container"><CustomerLogoCarousel label="Used by global chemical manufacturers in 50+ countries" /></div>
       </section>
 

@@ -202,7 +202,7 @@ export default function ArticleReader() {
   const [openFaq, setOpenFaq] = useState(null)
 
   if (!article) return (
-    <div style={{ padding:'120px var(--gutter)', textAlign:'center' }}>
+    <div style={{ padding:'120px 0', textAlign:'center' }}>
       <div style={{ fontSize:56, marginBottom:16 }}>📄</div>
       <h1 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', marginBottom:12 }}>Article not found</h1>
       <p style={{ color:'var(--text-muted)', marginBottom:24 }}>This article may have moved or the URL may be incorrect.</p>
@@ -384,7 +384,7 @@ export default function ArticleReader() {
       </div>
 
       {/* Back to articles */}
-      <div style={{ borderTop:'1px solid var(--border-subtle)', background:'var(--gray-50)', padding:'24px var(--gutter)', textAlign:'center' }}>
+      <div style={{ borderTop:'1px solid var(--border-subtle)', background:'var(--gray-50)', padding:'24px 0', textAlign:'center' }}>
         <Link to="/us/sds-management-articles/" style={{ display:'inline-flex', alignItems:'center', gap:8, color:'var(--blue-600)', fontWeight:600, fontSize:15, textDecoration:'none' }}>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
           Back to all articles

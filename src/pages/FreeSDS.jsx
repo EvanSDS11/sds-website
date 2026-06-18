@@ -97,7 +97,7 @@ export default function FreeSDS() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(180deg,#ecfeff 0%,#fff 80%)', padding:'88px var(--gutter) 64px' }}>
+      <div style={{ background:'linear-gradient(180deg,#ecfeff 0%,#fff 80%)', padding:'88px 0 64px' }}>
         <div style={{ maxWidth:700, margin:'0 auto', textAlign:'center' }}>
           <div style={{ display:'inline-flex', alignItems:'center', gap:8, background:'rgba(0,180,166,.1)', border:'1px solid rgba(0,180,166,.25)', borderRadius:'var(--radius-pill)', padding:'5px 16px', marginBottom:20, fontSize:12.5, fontWeight:700, letterSpacing:'0.08em', textTransform:'uppercase', color:'var(--teal-600)' }}>
             100% Free SDS Management Software
@@ -120,7 +120,7 @@ export default function FreeSDS() {
       </div>
 
       {/* How it works — 4 IMAGE cards matching screenshot */}
-      <section style={{ background:'var(--gray-50)', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'72px 0' }}>
         <div className="container">
           <SectionLabel>Free Plan Includes</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.5rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:12, letterSpacing:'-0.02em' }}>
@@ -137,7 +137,7 @@ export default function FreeSDS() {
       </section>
 
       {/* What's missing section — IMAGE cards */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Why Choose a Paid Plan</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.5rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:12, letterSpacing:'-0.02em' }}>
@@ -158,7 +158,7 @@ export default function FreeSDS() {
       </section>
 
       {/* Comparison table */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container" style={{ maxWidth:760 }}>
           <SectionLabel>Feature Comparison</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:40 }}>Free vs. Paid — side by side</h2>
@@ -183,12 +183,12 @@ export default function FreeSDS() {
         </div>
       </section>
 
-      <section style={{ background:'#fff', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'56px 0' }}>
         <div className="container"><CustomerLogoCarousel label="Trusted by 10,000+ safety managers worldwide" /></div>
       </section>
 
       {/* CTA */}
-      <section style={{ background:'var(--blue-600)', padding:'72px var(--gutter)', textAlign:'center' }}>
+      <section style={{ background:'var(--blue-600)', padding:'72px 0', textAlign:'center' }}>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'#fff', marginBottom:14 }}>Start managing your SDSs for free today</h2>
         <p style={{ fontSize:17, color:'rgba(255,255,255,.82)', marginBottom:28, maxWidth:480, margin:'0 auto 28px' }}>No credit card required. Up to 200 SDSs, forever free.</p>
         <div style={{ display:'flex', gap:14, justifyContent:'center', flexWrap:'wrap' }}>

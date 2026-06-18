@@ -69,7 +69,7 @@ export default function Pricing() {
       </Helmet>
 
       <div style={{ background:'linear-gradient(180deg,var(--blue-50),#fff 380px)', minHeight:'100vh' }}>
-        <div style={{ maxWidth:'var(--container-max)', margin:'0 auto', padding:'48px var(--gutter) 80px' }}>
+        <div style={{ maxWidth:'var(--container-max)', margin:'0 auto', padding:'48px 0 80px' }}>
 
           {/* Migration banner */}
           <div style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:12, background:'var(--navy-800)', color:'#fff', borderRadius:14, padding:'14px 22px', marginBottom:40, flexWrap:'wrap' }}>
@@ -116,7 +116,7 @@ export default function Pricing() {
         </div>
 
         {/* FAQ */}
-        <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+        <section style={{ background:'#fff', padding:'80px 0' }}>
           <div style={{ maxWidth:'var(--container-narrow)', margin:'0 auto' }}>
             <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2.25rem', fontWeight:800, color:'var(--navy-800)', letterSpacing:'-0.02em', textAlign:'center', marginBottom:48 }}>Frequently asked questions</h2>
             <Accordion items={FAQS} />

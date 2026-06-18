@@ -79,7 +79,7 @@ export default function News() {
         <p className="inner-hero-desc">Stay current with REACH, GHS, OSHA HazCom, and global chemical compliance developments.</p>
       </div>
 
-      <section style={{ background:'#fff', padding:'64px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'64px 0' }}>
         <div className="container">
           {/* Search */}
           <div style={{ display:'flex', alignItems:'center', gap:10, background:'var(--gray-50)', border:'1.5px solid var(--border-default)', borderRadius:'var(--radius-lg)', padding:'10px 16px', maxWidth:560, marginBottom:48 }}>

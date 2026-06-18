@@ -9,7 +9,7 @@ export default function PFASArticle() {
         <title>PFAS in Safety Data Sheets: REACH Compliance Analysis | SDS Manager</title>
         <meta name="description" content="An analysis of PFAS substances documented across 43 countries in Safety Data Sheets, with focus on REACH compliance obligations." />
       </Helmet>
-      <div style={{ maxWidth:820, margin:'0 auto', padding:'80px var(--gutter) 100px' }}>
+      <div style={{ maxWidth:820, margin:'0 auto', padding:'80px 0 100px' }}>
         {/* Breadcrumb */}
         <div style={{ display:'flex', gap:8, fontSize:13, color:'var(--text-muted)', marginBottom:24 }}>
           <Link to="/us/" style={{ color:'var(--blue-600)', textDecoration:'none' }}>Home</Link>

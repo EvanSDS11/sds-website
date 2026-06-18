@@ -6,9 +6,9 @@ export default function Layout() {
   const { pathname } = useLocation()
   const isSignup = pathname.includes('/signup')
   return (
-    <div style={{ display:'flex', flexDirection:'column', minHeight:'100vh' }}>
+    <div style={{ display:'flex', flexDirection:'column', width:'100%', minHeight:'100vh' }}>
       {!isSignup && <Navbar />}
-      <main style={{ flex:1, paddingTop: isSignup ? 0 : 'var(--nav-h)' }}>
+      <main style={{ flex:1, width:'100%', paddingTop: isSignup ? 0 : 'var(--nav-h)' }}>
         <Outlet />
       </main>
       {!isSignup && <Footer />}

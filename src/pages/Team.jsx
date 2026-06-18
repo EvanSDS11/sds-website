@@ -68,7 +68,7 @@ export default function Team() {
       </Helmet>
 
       {/* Founder message */}
-      <section style={{ background:'#fff', padding:'72px var(--gutter) 0' }}>
+      <section style={{ background:'#fff', padding:'72px 0 0' }}>
         <div className="container" style={{ maxWidth:920 }}>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.5rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:36 }}>A Message from Our Founder</h1>
           <div style={{ background:'var(--gray-50)', borderRadius:20, padding:'36px 40px', border:'1px solid var(--border-subtle)', boxShadow:'var(--shadow-card)', display:'grid', gridTemplateColumns:'1fr auto', gap:36, alignItems:'center' }} className="founder-card">
@@ -93,7 +93,7 @@ export default function Team() {
       </section>
 
       {/* Mission & Values */}
-      <section style={{ background:'#fff', padding:'64px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'64px 0' }}>
         <div className="container" style={{ maxWidth:920 }}>
           <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:56, alignItems:'flex-start' }} className="mission-row">
             <div>
@@ -121,7 +121,7 @@ export default function Team() {
       </section>
 
       {/* Leadership Team — matching screenshot exactly */}
-      <section style={{ background:'var(--gray-50)', padding:'64px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'64px 0' }}>
         <div className="container" style={{ maxWidth:960 }}>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:12 }}>Meet Our Leadership Team</h2>
           <p style={{ textAlign:'center', fontSize:16, color:'var(--text-muted)', marginBottom:44, maxWidth:600, margin:'0 auto 44px', lineHeight:1.65 }}>
@@ -203,7 +203,7 @@ export default function Team() {
       </div>
 
       {/* Why Choose */}
-      <section style={{ background:'var(--gray-50)', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'72px 0' }}>
         <div className="container" style={{ maxWidth:920 }}>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>Why Businesses Choose SDS Manager</h2>
           <div style={{ display:'grid', gridTemplateColumns:'repeat(3,1fr)', gap:20 }} className="why-grid">
@@ -221,7 +221,7 @@ export default function Team() {
         </div>
       </section>
 
-      <section style={{ background:'var(--blue-600)', padding:'72px var(--gutter)', textAlign:'center' }}>
+      <section style={{ background:'var(--blue-600)', padding:'72px 0', textAlign:'center' }}>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'#fff', marginBottom:12 }}>Looking for a partner in SDS compliance?</h2>
         <p style={{ fontSize:17, color:'rgba(255,255,255,.85)', marginBottom:28, maxWidth:520, margin:'0 auto 28px' }}>Schedule a 30-minute call with our team to see how SDS Manager can work for your organization.</p>
         <div style={{ display:'flex', gap:14, justifyContent:'center', flexWrap:'wrap' }}>

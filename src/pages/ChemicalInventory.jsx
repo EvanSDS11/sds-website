@@ -60,7 +60,7 @@ export default function ChemicalInventory() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(180deg,#f0f4ff 0%,#fff 100%)', padding:'88px var(--gutter) 72px' }}>
+      <div style={{ background:'linear-gradient(180deg,#f0f4ff 0%,#fff 100%)', padding:'88px 0 72px' }}>
         <div style={{ maxWidth:680, margin:'0 auto', textAlign:'center' }}>
           <div className="ds-overline" style={{ marginBottom:16, display:'block' }}>Chemical Inventory</div>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,5vw,3.5rem)', fontWeight:800, color:'var(--navy-800)', lineHeight:1.05, letterSpacing:'-0.03em', marginBottom:20 }}>
@@ -114,7 +114,7 @@ export default function ChemicalInventory() {
       </section>
 
       {/* Feature rows */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           {[
             {
@@ -160,7 +160,7 @@ export default function ChemicalInventory() {
         </div>
       </section>
 
-      <section style={{ background:'var(--gray-50)', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'56px 0' }}>
         <div className="container"><CustomerLogoCarousel label="Trusted by 10,000+ safety managers worldwide" /></div>
       </section>
 

@@ -193,7 +193,7 @@ export default function FAQ() {
       </Helmet>
 
       {/* ── Hero ─────────────────────────────────────────────────── */}
-      <div style={{ background:'linear-gradient(135deg,var(--navy-800) 0%,var(--navy-900) 100%)', padding:'72px var(--gutter) 56px', textAlign:'center', position:'relative', overflow:'hidden' }}>
+      <div style={{ background:'linear-gradient(135deg,var(--navy-800) 0%,var(--navy-900) 100%)', padding:'72px 0 56px', textAlign:'center', position:'relative', overflow:'hidden' }}>
         {/* Decorative circles */}
         <div style={{ position:'absolute', width:400, height:400, borderRadius:'50%', background:'rgba(39,86,197,.15)', top:-120, right:-80, pointerEvents:'none' }}/>
         <div style={{ position:'absolute', width:280, height:280, borderRadius:'50%', background:'rgba(0,180,166,.1)', bottom:-80, left:-60, pointerEvents:'none' }}/>
@@ -220,7 +220,7 @@ export default function FAQ() {
       </div>
 
       {/* ── Category cards ────────────────────────────────────────── */}
-      <div style={{ background:'var(--gray-50)', padding:'40px var(--gutter) 32px', borderBottom:'1px solid var(--border-subtle)' }}>
+      <div style={{ background:'var(--gray-50)', padding:'40px 0 32px', borderBottom:'1px solid var(--border-subtle)' }}>
         <div className="container">
           <div style={{ display:'grid', gridTemplateColumns:'repeat(4,1fr)', gap:14 }} className="faq-cats">
             {CATEGORIES.map(cat => {

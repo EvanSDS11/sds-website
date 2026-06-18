@@ -28,7 +28,7 @@ export default function ContactUs() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(180deg,var(--blue-50),#fff 70%)', padding:'88px var(--gutter) 64px', textAlign:'center' }}>
+      <div style={{ background:'linear-gradient(180deg,var(--blue-50),#fff 70%)', padding:'88px 0 64px', textAlign:'center' }}>
         <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,4.5vw,3rem)', fontWeight:800, color:'var(--navy-800)', marginBottom:16, letterSpacing:'-0.025em' }}>Give us a shout</h1>
         <p style={{ fontSize:18, color:'var(--text-muted)', maxWidth:520, margin:'0 auto', lineHeight:1.65 }}>We typically respond within 2 hours during business hours. No bots, no tickets — a real safety expert will reply.</p>
       </div>

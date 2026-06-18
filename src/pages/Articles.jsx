@@ -79,7 +79,7 @@ export default function Articles() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(180deg,var(--blue-50) 0%,#fff 70%)', padding:'72px var(--gutter) 32px' }}>
+      <div style={{ background:'linear-gradient(180deg,var(--blue-50) 0%,#fff 70%)', padding:'72px 0 32px' }}>
         <div className="container" style={{ textAlign:'center', maxWidth:640 }}>
           <p className="ds-overline" style={{ marginBottom:12 }}>SDS Manager Blog</p>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.875rem,4vw,2.625rem)', fontWeight:800, color:'var(--navy-800)', marginBottom:14, letterSpacing:'-0.02em', lineHeight:1.15 }}>
@@ -100,7 +100,7 @@ export default function Articles() {
       </div>
 
       {/* Grid */}
-      <section style={{ background:'#fff', padding:'40px var(--gutter) 80px' }}>
+      <section style={{ background:'#fff', padding:'40px 0 80px' }}>
         <div className="container">
           <div style={{ display:'grid', gridTemplateColumns:'repeat(3,1fr)', gap:28 }} className="articles-grid">
             {ARTICLES.map(article => (
@@ -157,7 +157,7 @@ export default function Articles() {
       </section>
 
       {/* CTA */}
-      <section style={{ background:'var(--blue-600)', padding:'64px var(--gutter)', textAlign:'center' }}>
+      <section style={{ background:'var(--blue-600)', padding:'64px 0', textAlign:'center' }}>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'#fff', marginBottom:14 }}>Ready to get started?</h2>
         <p style={{ fontSize:17, color:'rgba(255,255,255,.82)', marginBottom:28, maxWidth:480, margin:'0 auto 28px' }}>Join 10,000+ safety managers who trust SDS Manager for chemical compliance.</p>
         <Link to="/us/signup/" className="btn btn-white btn-lg">Start Free Trial</Link>

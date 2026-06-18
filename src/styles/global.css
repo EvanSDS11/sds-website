@@ -4,7 +4,8 @@
 /* ── Reset ────────────────────────────────────────────────────────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { font-family: var(--font-body); color: var(--text-body); background: var(--surface-page); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-body); color: var(--text-body); background: var(--surface-page); -webkit-font-smoothing: antialiased; min-width: 1280px; overflow-x: auto; }
+#root { width: 100%; display: flex; flex-direction: column; min-height: 100vh; }
 a { text-decoration: none; color: inherit; }
 button { cursor: pointer; border: none; background: none; font-family: inherit; }
 img { max-width: 100%; display: block; }
@@ -69,7 +70,7 @@ ul, ol { list-style: none; }
   --space-7: 2.5rem; --space-8: 3rem; --space-9: 4rem;
   --space-10: 5rem; --space-11: 6rem; --space-12: 8rem;
   --section-y: 6rem; --section-y-sm: 3.5rem;
-  --container-max: 1200px; --container-wide: 1320px;
+  --container-max: 1440px; --container-wide: 1600px;
   --container-narrow: 760px; --gutter: 1.5rem;
 
   /* Radius */
@@ -113,9 +114,15 @@ ul, ol { list-style: none; }
 }
 
 /* ── Layout ───────────────────────────────────────────────────────── */
-.container { max-width: var(--container-max); margin: 0 auto; padding: 0 var(--gutter); }
-.section { padding: var(--section-y) var(--gutter); }
-.section-sm { padding: var(--section-y-sm) var(--gutter); }
+/* Full-width outer wrappers — backgrounds always bleed to viewport edge */
+section, .section-wrapper { width: 100%; box-sizing: border-box; }
+
+/* Inner centered content container */
+.container { max-width: var(--container-max); width: 100%; margin-left: auto; margin-right: auto; padding: 0 var(--gutter); }
+
+/* Section vertical rhythm — NO horizontal padding so background bleeds full width */
+.section    { width: 100%; padding: var(--section-y) 0; }
+.section-sm { width: 100%; padding: var(--section-y-sm) 0; }
 .section-gray  { background: var(--gray-50); }
 .section-white { background: var(--white); }
 .section-navy  { background: var(--navy-800); }
@@ -251,7 +258,7 @@ ul, ol { list-style: none; }
   background: radial-gradient(110% 80% at 50% 0%, var(--blue-100) 0%, var(--blue-50) 34%, #fff 72%);
   padding: 96px var(--gutter) 0; text-align: center; overflow: hidden;
 }
-.page-hero-inner { max-width: 860px; margin: 0 auto; }
+.page-hero-inner { max-width: 860px; margin: 0 auto; padding: 0 var(--gutter); }
 .page-hero-eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   background: #fff; border: 1px solid var(--border-subtle);

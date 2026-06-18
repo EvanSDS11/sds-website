@@ -146,14 +146,14 @@ export default function IncidentManagement() {
       />
 
       {/* Live dashboard mockup */}
-      <section style={{ background:'var(--gray-50)', padding:'64px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'64px 0' }}>
         <div className="container">
           <IncidentDashboard />
         </div>
       </section>
 
       {/* Core capabilities — slide carousel */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Core Capabilities</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:8, letterSpacing:'-0.02em' }}>
@@ -202,7 +202,7 @@ export default function IncidentManagement() {
       </section>
 
       {/* Why SDS Manager EHS */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Why SDS Manager EHS?</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48, letterSpacing:'-0.02em' }}>
@@ -216,7 +216,7 @@ export default function IncidentManagement() {
       </section>
 
       {/* Industries */}
-      <section style={{ background:'#fff', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'72px 0' }}>
         <div className="container">
           <SectionLabel>Industries</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:12, letterSpacing:'-0.02em' }}>

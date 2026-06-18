@@ -156,7 +156,7 @@ export function IndustryPills({ industries }) {
 /* ── CTA band (product pages) ────────────────────────────────────── */
 export function PageCTA({ eyebrow, title, desc, cta, ctaTo = '/us/signup/', ghost, ghostTo }) {
   return (
-    <section style={{ textAlign:'center', padding:'80px var(--gutter)', background:'linear-gradient(135deg, var(--navy-800), var(--navy-900))' }}>
+    <section style={{ textAlign:'center', padding:'80px 0', background:'linear-gradient(135deg, var(--navy-800), var(--navy-900))' }}>
       {eyebrow && <SectionLabel color="rgba(255,255,255,.5)">{eyebrow}</SectionLabel>}
       <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,4vw,2.5rem)', fontWeight:800, color:'#fff', letterSpacing:'-0.02em', margin:'0 auto 16px', maxWidth:640, lineHeight:1.2 }}>{title}</h2>
       {desc && <p style={{ fontSize:17, color:'rgba(255,255,255,.75)', marginBottom:32, maxWidth:520, margin:'0 auto 32px', lineHeight:1.65 }}>{desc}</p>}
@@ -171,7 +171,7 @@ export function PageCTA({ eyebrow, title, desc, cta, ctaTo = '/us/signup/', ghos
 /* ── Related modules ─────────────────────────────────────────────── */
 export function RelatedModules({ modules }) {
   return (
-    <section style={{ background:'var(--gray-50)', padding:'72px var(--gutter)' }}>
+    <section style={{ background:'var(--gray-50)', padding:'72px 0' }}>
       <div className="container">
         <div style={{ textAlign:'center', marginBottom:40 }}>
           <SectionLabel>The Platform</SectionLabel>
@@ -202,7 +202,7 @@ import React, { useState } from 'react'
 export function PageFAQ({ items }) {
   const [open, setOpen] = useState(0)
   return (
-    <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+    <section style={{ background:'#fff', padding:'80px 0' }}>
       <div className="container" style={{ maxWidth:'var(--container-narrow)' }}>
         <SectionLabel>FAQ</SectionLabel>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:40 }}>Frequently asked questions</h2>

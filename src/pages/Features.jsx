@@ -34,7 +34,7 @@ const ACCESS_FEATURES = [
 
 function Section({ label, title, features }) {
   return (
-    <section style={{ padding:'72px var(--gutter)', background:'var(--gray-50)' }}>
+    <section style={{ padding:'72px 0', background:'var(--gray-50)' }}>
       <div className="container">
         <SectionLabel>{label}</SectionLabel>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>{title}</h2>
@@ -55,7 +55,7 @@ export default function Features() {
         <meta name="description" content="Every SDS Manager feature: SDS library, chemical inventory, EHS, AI validation, labels, risk assessments, reports, and more." />
       </Helmet>
 
-      <div style={{ background:'linear-gradient(180deg,var(--blue-50),#fff)', padding:'80px var(--gutter) 64px', textAlign:'center' }}>
+      <div style={{ background:'linear-gradient(180deg,var(--blue-50),#fff)', padding:'80px 0 64px', textAlign:'center' }}>
         <div className="ds-overline" style={{ marginBottom:14, display:'block' }}>Everything in One Platform</div>
         <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,4.5vw,3rem)', fontWeight:800, color:'var(--navy-800)', marginBottom:16, letterSpacing:'-0.025em' }}>
           Chemical management made easy
@@ -73,13 +73,13 @@ export default function Features() {
       <Section label="Manage & Comply" title="Stay compliant without the manual work." features={MANAGE_FEATURES} />
       <Section label="Employee Access" title="Every worker, every device, anywhere." features={ACCESS_FEATURES} />
 
-      <section style={{ background:'#fff', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'56px 0' }}>
         <div className="container">
           <CustomerLogoCarousel label="Trusted by 10,000+ safety managers worldwide" />
         </div>
       </section>
 
-      <section style={{ background:'var(--blue-600)', padding:'72px var(--gutter)', textAlign:'center' }}>
+      <section style={{ background:'var(--blue-600)', padding:'72px 0', textAlign:'center' }}>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'#fff', marginBottom:12 }}>Ready to try every feature free?</h2>
         <p style={{ fontSize:17, color:'rgba(255,255,255,.82)', marginBottom:28, maxWidth:480, margin:'0 auto 28px' }}>30-day free trial — no credit card required.</p>
         <Link to="/us/signup/" className="btn btn-white btn-lg">Start Free Trial</Link>

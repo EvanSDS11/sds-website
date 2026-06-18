@@ -77,7 +77,7 @@ export default function RiskManagement() {
         img="https://sdsmanager.com/images/ehs/risk.webp"
       />
 
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Core Features</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.875rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>
@@ -90,7 +90,7 @@ export default function RiskManagement() {
         <style>{`@media(max-width:1024px){.feat-4{grid-template-columns:repeat(2,1fr)!important}}@media(max-width:540px){.feat-4{grid-template-columns:1fr!important}}`}</style>
       </section>
 
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Why Choose SDS Manager</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>

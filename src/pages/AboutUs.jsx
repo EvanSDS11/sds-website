@@ -32,7 +32,7 @@ export default function AboutUs() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(135deg,var(--navy-800),var(--navy-900))', padding:'96px var(--gutter) 72px', color:'#fff' }}>
+      <div style={{ background:'linear-gradient(135deg,var(--navy-800),var(--navy-900))', padding:'96px 0 72px', color:'#fff' }}>
         <div className="container" style={{ textAlign:'center' }}>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2.25rem,5vw,3.25rem)', fontWeight:800, color:'#fff', marginBottom:20, lineHeight:1.1, letterSpacing:'-0.025em' }}>Welcome to SDS Manager</h1>
           <p style={{ fontSize:18, color:'rgba(255,255,255,.8)', maxWidth:620, margin:'0 auto 36px', lineHeight:1.7 }}>
@@ -47,7 +47,7 @@ export default function AboutUs() {
 
       {/* Stats */}
       <div style={{ background:'#fff', borderBottom:'1px solid var(--border-subtle)' }}>
-        <div className="container" style={{ padding:'40px var(--gutter)' }}>
+        <div className="container" style={{ padding:'40px 0' }}>
           <div style={{ display:'grid', gridTemplateColumns:`repeat(${STATS.length},1fr)`, gap:20 }} className="stats-row">
             {STATS.map(s=>(
               <div key={s.label} style={{ textAlign:'center', padding:'20px 0' }}>
@@ -61,7 +61,7 @@ export default function AboutUs() {
       </div>
 
       {/* Mission */}
-      <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
         <div className="container">
           <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:64, alignItems:'center' }} className="mission-grid">
             <div>
@@ -84,7 +84,7 @@ export default function AboutUs() {
       </section>
 
       {/* Values */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <SectionLabel>Why Choose SDS Manager?</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>Built by safety professionals, for safety professionals.</h2>
@@ -102,7 +102,7 @@ export default function AboutUs() {
       </section>
 
       {/* ISO Certifications */}
-      <section style={{ background:'var(--gray-50)', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'72px 0' }}>
         <div className="container" style={{ textAlign:'center' }}>
           <SectionLabel>Security & Quality</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.875rem', fontWeight:800, color:'var(--navy-800)', marginBottom:12 }}>ISO-Certified for Enterprise Security</h2>
@@ -120,7 +120,7 @@ export default function AboutUs() {
       </section>
 
       {/* Customer logos */}
-      <section style={{ background:'#fff', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'72px 0' }}>
         <div className="container">
           <SectionLabel>Our Customers</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.875rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:40 }}>Trusted by global industry leaders</h2>
@@ -129,7 +129,7 @@ export default function AboutUs() {
       </section>
 
       {/* Offices */}
-      <section style={{ background:'var(--gray-50)', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'72px 0' }}>
         <div className="container">
           <SectionLabel>Our Offices</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.875rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:40 }}>A global team, a single mission.</h2>
@@ -148,7 +148,7 @@ export default function AboutUs() {
       </section>
 
       {/* Resellers CTA */}
-      <section style={{ background:'var(--blue-600)', padding:'64px var(--gutter)', textAlign:'center' }}>
+      <section style={{ background:'var(--blue-600)', padding:'64px 0', textAlign:'center' }}>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.875rem', fontWeight:800, color:'#fff', marginBottom:12 }}>Seeking Resellers</h2>
         <p style={{ fontSize:16, color:'rgba(255,255,255,.85)', marginBottom:28, maxWidth:480, margin:'0 auto 28px' }}>Join our global partner network and help safety managers in your region access world-class SDS compliance tools.</p>
         <Link to="/us/contact-us/" className="btn btn-white btn-lg">Become a Partner</Link>

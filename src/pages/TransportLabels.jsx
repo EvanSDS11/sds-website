@@ -79,7 +79,7 @@ export default function TransportLabels() {
       </Helmet>
 
       {/* ── Hero ─────────────────────────────────────────────────── */}
-      <div style={{ background:'linear-gradient(135deg,#0a1529 0%,var(--navy-800) 100%)', padding:'80px var(--gutter) 64px' }}>
+      <div style={{ background:'linear-gradient(135deg,#0a1529 0%,var(--navy-800) 100%)', padding:'80px 0 64px' }}>
         <div style={{ maxWidth:780, margin:'0 auto', textAlign:'center' }}>
           <div style={{ display:'inline-flex', alignItems:'center', gap:8, background:'rgba(255,255,255,.1)', border:'1px solid rgba(255,255,255,.2)', borderRadius:'var(--radius-pill)', padding:'6px 18px', marginBottom:20, fontSize:12.5, fontWeight:700, letterSpacing:'0.08em', color:'rgba(255,255,255,.9)', textTransform:'uppercase' }}>
             100% Free · DOT & GHS Compliant
@@ -116,7 +116,7 @@ export default function TransportLabels() {
 
       {/* ── Results or content ───────────────────────────────────── */}
       {searched ? (
-        <section style={{ background:'var(--gray-50)', padding:'56px var(--gutter)' }}>
+        <section style={{ background:'var(--gray-50)', padding:'56px 0' }}>
           <div className="container">
             <div style={{ marginBottom:16, fontSize:14.5, color:'var(--text-muted)', fontWeight:500 }}>{results.length} result{results.length!==1?'s':''}{query?` for "${query}"`:''}</div>
             <div style={{ background:'#fff', borderRadius:16, border:'1px solid var(--border-subtle)', overflow:'hidden', boxShadow:'var(--shadow-card)' }}>
@@ -161,7 +161,7 @@ export default function TransportLabels() {
       ) : (
         <>
           {/* ── What are transport labels ────────────────────────── */}
-          <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+          <section style={{ background:'#fff', padding:'80px 0' }}>
             <div className="container">
               <div style={{ display:'grid', gridTemplateColumns:'1fr 1fr', gap:56, alignItems:'center' }} className="info-row">
                 <div style={{ borderRadius:20, overflow:'hidden', boxShadow:'var(--shadow-xl)', aspectRatio:'4/3', background:'var(--gray-50)' }}>
@@ -211,7 +211,7 @@ export default function TransportLabels() {
           </section>
 
           {/* ── How it works — 3 IMAGE cards ─────────────────────── */}
-          <section style={{ background:'var(--gray-50)', padding:'80px var(--gutter)' }}>
+          <section style={{ background:'var(--gray-50)', padding:'80px 0' }}>
             <div className="container">
               <SectionLabel>How It Works</SectionLabel>
               <h2 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.75rem,3.5vw,2.25rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:12 }}>How the Free GHS Compliant Transport Label Maker Works</h2>
@@ -273,7 +273,7 @@ export default function TransportLabels() {
           </section>
 
           {/* ── Why use — 4 IMAGE cards ───────────────────────────── */}
-          <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+          <section style={{ background:'#fff', padding:'80px 0' }}>
             <div className="container">
               <SectionLabel>Features</SectionLabel>
               <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:48 }}>Why use our Transport Label Generator</h2>
@@ -287,7 +287,7 @@ export default function TransportLabels() {
       )}
 
       {/* ── FAQ ─────────────────────────────────────────────────── */}
-      <section style={{ background:'var(--gray-50)', padding:'72px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'72px 0' }}>
         <div className="container" style={{ maxWidth:780 }}>
           <SectionLabel>FAQ</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.75rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:36 }}>About Transport Labels</h2>
@@ -305,7 +305,7 @@ export default function TransportLabels() {
       </section>
 
       {/* CTA */}
-      <section style={{ background:'linear-gradient(135deg,#0a1529,var(--navy-800))', padding:'72px var(--gutter)', textAlign:'center' }}>
+      <section style={{ background:'linear-gradient(135deg,#0a1529,var(--navy-800))', padding:'72px 0', textAlign:'center' }}>
         <h2 style={{ fontFamily:'var(--font-display)', fontSize:'2rem', fontWeight:800, color:'#fff', marginBottom:12 }}>Stay Safe. Stay Compliant.</h2>
         <p style={{ fontSize:17, color:'rgba(255,255,255,.82)', marginBottom:28, maxWidth:520, margin:'0 auto 28px', lineHeight:1.65 }}>Every shipment is a responsibility. Use SDS Manager's free DOT and GHS-compliant transport label generator.</p>
         <div style={{ display:'flex', gap:14, justifyContent:'center', flexWrap:'wrap' }}>

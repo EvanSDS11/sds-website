@@ -64,7 +64,7 @@ export default function EHSSoftware() {
       </Helmet>
 
       {/* Hero */}
-      <div style={{ background:'linear-gradient(135deg,var(--blue-50) 0%,#f0f4ff 60%,#fff 100%)', padding:'88px var(--gutter) 72px' }}>
+      <div style={{ background:'linear-gradient(135deg,var(--blue-50) 0%,#f0f4ff 60%,#fff 100%)', padding:'88px 0 72px' }}>
         <div style={{ maxWidth:800, margin:'0 auto', textAlign:'center' }}>
           <div className="ds-overline" style={{ marginBottom:16, display:'block' }}>EHS Software</div>
           <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(2rem,4.5vw,3.25rem)', fontWeight:800, color:'var(--navy-800)', lineHeight:1.08, letterSpacing:'-0.025em', marginBottom:20 }}>
@@ -121,7 +121,7 @@ export default function EHSSoftware() {
       </section>
 
       {/* WHY cards — matching Image 2 from screenshots */}
-      <section style={{ background:'#fff', padding:'80px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'80px 0' }}>
         <div className="container">
           <div style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:16, marginBottom:20 }}>
             <div style={{ height:2, width:40, background:'var(--blue-600)' }}/>
@@ -139,7 +139,7 @@ export default function EHSSoftware() {
       </section>
 
       {/* Industries */}
-      <section style={{ background:'var(--gray-50)', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'56px 0' }}>
         <div className="container" style={{ textAlign:'center' }}>
           <SectionLabel>Industries We Serve</SectionLabel>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.75rem', fontWeight:800, color:'var(--navy-800)', marginBottom:32 }}>Built for every high-risk industry</h2>
@@ -154,14 +154,14 @@ export default function EHSSoftware() {
       </section>
 
       {/* Customer logos */}
-      <section style={{ background:'#fff', padding:'56px var(--gutter)' }}>
+      <section style={{ background:'#fff', padding:'56px 0' }}>
         <div className="container">
           <CustomerLogoCarousel label="Trusted by 10,000+ EHS managers worldwide" />
         </div>
       </section>
 
       {/* FAQ */}
-      <section style={{ background:'var(--gray-50)', padding:'64px var(--gutter)' }}>
+      <section style={{ background:'var(--gray-50)', padding:'64px 0' }}>
         <div className="container" style={{ maxWidth:760 }}>
           <h2 style={{ fontFamily:'var(--font-display)', fontSize:'1.75rem', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:32 }}>Frequently Asked Questions</h2>
           {FAQS.map((faq, i) => (

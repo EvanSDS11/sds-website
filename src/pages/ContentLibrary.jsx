@@ -299,7 +299,7 @@ export default function ContentLibrary() {
       </Helmet>
 
       {/* Hero matching screenshot exactly */}
-      <div style={{ background:'linear-gradient(180deg,#f0f4ff 0%,#fff 100%)', padding:'60px var(--gutter) 32px', borderBottom:'1px solid var(--border-subtle)' }}>
+      <div style={{ background:'linear-gradient(180deg,#f0f4ff 0%,#fff 100%)', padding:'60px 0 32px', borderBottom:'1px solid var(--border-subtle)' }}>
         <h1 style={{ fontFamily:'var(--font-display)', fontSize:'clamp(1.5rem,3vw,2rem)', fontWeight:800, color:'var(--navy-800)', textAlign:'center', marginBottom:20, letterSpacing:'-0.015em' }}>
           SDS Management & Chemical Safety Document Library
         </h1>
@@ -316,7 +316,7 @@ export default function ContentLibrary() {
       </div>
 
       {/* Body */}
-      <div style={{ display:'grid', gridTemplateColumns:'200px 1fr', maxWidth:'var(--container-max)', margin:'0 auto', padding:'24px var(--gutter) 80px', gap:28 }} className="cl-layout">
+      <div style={{ display:'grid', gridTemplateColumns:'200px 1fr', maxWidth:'var(--container-max)', margin:'0 auto', padding:'24px 0 80px', gap:28 }} className="cl-layout">
 
         {/* Sidebar — exactly matches screenshot */}
         <aside>
@@ -387,7 +387,7 @@ export default function ContentLibrary() {
       </div>
 
       {/* CTA — matches screenshot blue banner */}
-      <div style={{ background:'var(--blue-600)', padding:'28px var(--gutter)', display:'flex', alignItems:'center', justifyContent:'space-between', flexWrap:'wrap', gap:16 }}>
+      <div style={{ background:'var(--blue-600)', padding:'28px 0', display:'flex', alignItems:'center', justifyContent:'space-between', flexWrap:'wrap', gap:16 }}>
         <div>
           <p style={{ color:'#fff', fontFamily:'var(--font-display)', fontWeight:700, fontSize:18, margin:0 }}>Ready to get started?</p>
           <p style={{ color:'rgba(255,255,255,.8)', fontSize:14, margin:'4px 0 0' }}>Schedule a demo today!</p>
