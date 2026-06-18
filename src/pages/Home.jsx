@@ -648,9 +648,19 @@ export default function Home() {
       </Helmet>
 
       {/* Hero — two-column layout: text left, compliance panel right */}
-      <section style={{background:'radial-gradient(110% 90% at 50% 0%, var(--blue-100) 0%, var(--blue-50) 34%, #fff 75%)',paddingTop:72,paddingBottom:0,overflow:'hidden'}}>
-        <div style={{maxWidth:'var(--container-max)',margin:'0 auto',padding:'0 var(--gutter)'}}>
-          <div style={{display:'grid',gridTemplateColumns:'1fr 420px',gap:56,alignItems:'center',paddingBottom:56}} className="hero-split-home">
+      <section style={{position:'relative',paddingTop:72,paddingBottom:0,overflow:'hidden',
+        background:'radial-gradient(ellipse 140% 80% at 60% -10%, #dbeafe 0%, #eff6ff 35%, #f8faff 60%, #ffffff 100%)'}}>
+
+        {/* Global page texture — repeating dot grid at ultra-low opacity */}
+        <div style={{position:'absolute',inset:0,pointerEvents:'none',zIndex:0,
+          backgroundImage:`url("data:image/svg+xml,%3Csvg width='32' height='32' viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='2' cy='2' r='1.2' fill='%232563eb' fill-opacity='0.045'/%3E%3C/svg%3E")`,
+          backgroundRepeat:'repeat'}}/>
+        {/* Soft radial bloom top-right */}
+        <div style={{position:'absolute',top:'-20%',right:'-10%',width:'55%',height:'120%',pointerEvents:'none',zIndex:0,
+          background:'radial-gradient(ellipse at center, rgba(99,102,241,.07) 0%, transparent 70%)'}}/>
+
+        <div style={{maxWidth:'var(--container-max)',margin:'0 auto',padding:'0 var(--gutter)',position:'relative',zIndex:1}}>
+          <div style={{display:'grid',gridTemplateColumns:'1fr 440px',gap:56,alignItems:'center',paddingBottom:56}} className="hero-split-home">
 
             {/* Left column — text */}
             <div>
@@ -682,23 +692,74 @@ export default function Home() {
               <p style={{fontSize:14,color:'var(--blue-600)',fontWeight:500}}>30 day free trial. No credit card required.</p>
             </div>
 
-            {/* Right column — compliance feature panel matching screenshot */}
-            <div style={{background:'linear-gradient(160deg,#f0f4ff 0%,#e8edff 100%)',borderRadius:24,padding:'36px 32px',border:'1px solid rgba(99,102,241,.15)',boxShadow:'0 20px 60px rgba(79,70,229,.12)'}}>
-              <div style={{display:'flex',flexDirection:'column',gap:20}}>
+            {/* Right column — glassmorphic compliance panel */}
+            <div style={{
+              borderRadius:24,padding:'28px 24px',
+              background:'rgba(255,255,255,0.55)',
+              backdropFilter:'blur(20px)',WebkitBackdropFilter:'blur(20px)',
+              border:'1px solid rgba(255,255,255,0.8)',
+              boxShadow:'0 20px 25px -5px rgba(37,99,235,.1), 0 8px 10px -6px rgba(37,99,235,.06), inset 0 1px 0 rgba(255,255,255,.9)'
+            }}>
+              <div style={{display:'flex',flexDirection:'column',gap:12}}>
                 {[
-                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>,title:'17M+ Safety Data Sheets',desc:'Search the world\'s largest SDS database — always current, always compliant.'},
-                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>,title:'Automatic SDS Updates',desc:'We monitor supplier websites and alert you when new revisions are available.'},
-                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>,title:'Instant QR Code Access',desc:'Employees scan a QR poster to access all SDSs — no login required.'},
-                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>,title:'39+ Languages',desc:'Full SDS management in every language your workforce needs.'},
-                  {icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>,title:'OSHA HazCom 2025 Ready',desc:'GHS Rev 7, REACH, and 50+ country regulations built in.'},
+                  {
+                    icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>,
+                    title:'17M+ Safety Data Sheets',
+                    desc:"Search the world's largest SDS database — always current, always compliant.",
+                    img:'https://images.unsplash.com/photo-1568992687947-868a62a9f521?w=320&h=120&fit=crop&q=60',
+                  },
+                  {
+                    icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>,
+                    title:'Automatic SDS Updates',
+                    desc:'We monitor supplier websites and alert you when new revisions are available.',
+                    img:'https://images.unsplash.com/photo-1518770660439-4636190af475?w=320&h=120&fit=crop&q=60',
+                  },
+                  {
+                    icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>,
+                    title:'Instant QR Code Access',
+                    desc:'Employees scan a QR poster to access all SDSs — no login required.',
+                    img:'https://images.unsplash.com/photo-1595079676339-1534801ad6cf?w=320&h=120&fit=crop&q=60',
+                  },
+                  {
+                    icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>,
+                    title:'39+ Languages',
+                    desc:'Full SDS management in every language your workforce needs.',
+                    img:'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=320&h=120&fit=crop&q=60',
+                  },
+                  {
+                    icon:<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--blue-600)" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>,
+                    title:'OSHA HazCom 2025 Ready',
+                    desc:'GHS Rev 7, REACH, and 50+ country regulations built in.',
+                    img:'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=320&h=120&fit=crop&q=60',
+                  },
                 ].map(item => (
-                  <div key={item.title} style={{display:'flex',gap:14,alignItems:'flex-start',padding:'14px 16px',background:'rgba(255,255,255,.75)',borderRadius:14,backdropFilter:'blur(8px)'}}>
-                    <div style={{width:40,height:40,borderRadius:10,background:'#fff',display:'grid',placeItems:'center',flexShrink:0,boxShadow:'0 2px 8px rgba(79,70,229,.12)'}}>
+                  <div key={item.title} style={{
+                    display:'flex',gap:14,alignItems:'center',padding:'14px 16px',
+                    background:'rgba(255,255,255,0.82)',
+                    borderRadius:14,
+                    backdropFilter:'blur(10px)',WebkitBackdropFilter:'blur(10px)',
+                    border:'1px solid rgba(255,255,255,0.9)',
+                    boxShadow:'0 2px 8px rgba(37,99,235,.06)',
+                    position:'relative',overflow:'hidden',
+                    transition:'transform 180ms ease, box-shadow 180ms ease',
+                  }}
+                    onMouseEnter={e=>{e.currentTarget.style.transform='translateY(-1px)';e.currentTarget.style.boxShadow='0 6px 20px rgba(37,99,235,.12)'}}
+                    onMouseLeave={e=>{e.currentTarget.style.transform='translateY(0)';e.currentTarget.style.boxShadow='0 2px 8px rgba(37,99,235,.06)'}}>
+                    {/* Contextual photo — right side, fades to white on left */}
+                    <div style={{
+                      position:'absolute',right:0,top:0,bottom:0,width:'52%',pointerEvents:'none',
+                      backgroundImage:`url("${item.img}")`,
+                      backgroundSize:'cover',backgroundPosition:'center',
+                    }}>
+                      {/* Gradient mask: full white on left edge → transparent on right */}
+                      <div style={{position:'absolute',inset:0,background:'linear-gradient(to right, rgba(255,255,255,1) 0%, rgba(255,255,255,0.6) 40%, rgba(255,255,255,0.08) 100%)'}}/>
+                    </div>
+                    <div style={{width:40,height:40,borderRadius:10,background:'linear-gradient(135deg,#eff6ff,#dbeafe)',display:'grid',placeItems:'center',flexShrink:0,boxShadow:'0 2px 8px rgba(37,99,235,.15)',position:'relative',zIndex:1}}>
                       {item.icon}
                     </div>
-                    <div>
-                      <div style={{fontFamily:'var(--font-display)',fontWeight:700,fontSize:15,color:'var(--navy-800)',marginBottom:3}}>{item.title}</div>
-                      <div style={{fontSize:13,color:'var(--text-muted)',lineHeight:1.5}}>{item.desc}</div>
+                    <div style={{position:'relative',zIndex:1}}>
+                      <div style={{fontFamily:'var(--font-display)',fontWeight:700,fontSize:15,color:'var(--navy-800)',marginBottom:2}}>{item.title}</div>
+                      <div style={{fontSize:12.5,color:'#64748b',lineHeight:1.5}}>{item.desc}</div>
                     </div>
                   </div>
                 ))}
